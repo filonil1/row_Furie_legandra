@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.wav
+*.png
+!fourier_task_a.png
+!fourier_task_b.png
+!music_analysis_fixed.png
