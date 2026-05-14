@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 *.wav
 *.png
+*.flp
 !fourier_task_a.png
 !fourier_task_b.png
 !music_analysis_fixed.png
